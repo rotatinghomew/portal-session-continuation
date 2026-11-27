@@ -1,0 +1,50 @@
+{
+  "studio": {
+    "issuer": "id.factory.invalid",
+    "subject": "op-50",
+    "sid": "cloud-81",
+    "org": "org-blue",
+    "client": "measure",
+    "device": "desk-4",
+    "ref": "ref-104"
+  },
+  "field": {
+    "issuer": "id.factory.invalid",
+    "subject": "op-50",
+    "sid": "cloud-82",
+    "org": "org-blue",
+    "client": "measure",
+    "device": "table-8",
+    "ref": "ref-203"
+  },
+  "pending-confirmation": {
+    "sid": "cloud-81",
+    "form": "form-19",
+    "revision": 5,
+    "subject": "op-50",
+    "org": "org-blue",
+    "device": "desk-4",
+    "verified_at": 9,
+    "channel": "routine"
+  },
+  "old-recovery": {
+    "sid": "cloud-81",
+    "form": "form-19",
+    "revision": 4,
+    "subject": "op-50",
+    "org": "org-blue",
+    "device": "desk-4",
+    "verified_at": 19,
+    "channel": "recovery"
+  },
+  "later-recovery": {
+    "sid": "recovery-41",
+    "form": "form-19",
+    "revision": 5,
+    "subject": "op-50",
+    "org": "org-blue",
+    "device": "table-8",
+    "verified_at": 40,
+    "channel": "recovery"
+  }
+}

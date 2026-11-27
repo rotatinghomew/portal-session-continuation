@@ -1,0 +1,12 @@
+{
+  "working-group": {
+    "org": "org-blue",
+    "subject": "op-50",
+    "working_group": "bench-A"
+  },
+  "time": {
+    "refresh_delivery_window_s": 14,
+    "confirmation_window_s": 30,
+    "recovery_window_s": 45
+  }
+}

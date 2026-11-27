@@ -1,0 +1,50 @@
+{
+  "initial-attempt": {
+    "sid": "cloud-81",
+    "at": 10,
+    "intent": "intent-37",
+    "device": "desk-4",
+    "evidence": "verified",
+    "observed_ref": "ref-104",
+    "reply": "not_seen"
+  },
+  "same-intent": {
+    "sid": "cloud-81",
+    "at": 12,
+    "intent": "intent-37",
+    "device": "desk-4",
+    "evidence": "verified",
+    "observed_ref": "ref-104"
+  },
+  "other-tab": {
+    "sid": "cloud-81",
+    "at": 12,
+    "intent": "intent-38",
+    "device": "desk-4",
+    "evidence": "verified",
+    "observed_ref": "ref-104"
+  },
+  "unknown": {
+    "sid": "cloud-81",
+    "at": 25,
+    "intent": "intent-51",
+    "device": null,
+    "evidence": "unverified",
+    "observed_ref": "ref-104"
+  },
+  "separate-instance-observation": {
+    "sid": "cloud-81",
+    "at": 30,
+    "intent": "intent-60",
+    "device": "desk-9",
+    "evidence": "verified",
+    "observed_ref": "ref-104"
+  },
+  "business-result": {
+    "at": 20,
+    "request": "intake-28",
+    "form": "form-18",
+    "revision": 5,
+    "reply": "not_seen"
+  }
+}

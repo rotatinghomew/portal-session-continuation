@@ -1,0 +1,41 @@
+{
+  "old-form": {
+    "form": "form-19",
+    "revision": 4,
+    "signed_in_as": "op-50",
+    "org": "org-blue",
+    "working_group": "bench-A"
+  },
+  "current-form": {
+    "form": "form-19",
+    "revision": 5,
+    "signed_in_as": "op-50",
+    "org": "org-blue",
+    "working_group": "bench-A"
+  },
+  "neighbor-form": {
+    "form": "form-82",
+    "revision": 5,
+    "signed_in_as": "op-50",
+    "org": "org-amber",
+    "working_group": "bench-A"
+  },
+  "earlier-receipt": {
+    "form": "form-18",
+    "revision": 5,
+    "at": 20,
+    "submission": "intake-28",
+    "sid": "cloud-81"
+  },
+  "draft-content": {
+    "form": "form-19",
+    "revision": 5,
+    "assay": "重复性测量",
+    "reading_um": [
+      20.21,
+      20.18
+    ],
+    "owner": "op-50",
+    "org": "org-blue"
+  }
+}
